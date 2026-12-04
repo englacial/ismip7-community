@@ -7,3 +7,8 @@ This demo was built for the ISMIP 7 pre-AGU meeting.
 At time of writing, ISMIP7 ouputs are not yet publicly available, but the plan is to provide an Icechunk store for ISMIP 7 output with the same format as ISMIP 6 once outputs are publicly available.
 
 ISMIP 7 forcing functions are available in an Icechunk store. Information about that store (and information about ISMIP 7 virtualized outputs, when available) can be found at: https://github.com/englacial/ismip7-indexing
+
+Written by: Thomas Teisberg (thomas.teisberg@astera.org) with help from Claude
+Data used:
+* ISMIP6 Icechunk store
+* IMBIE ([Otosaka et al., 2026](https://doi.org/10.5285/128c5e33-5224-4197-82f0-19dcc95b80a0)) (auto-downloaded in the notebook)
